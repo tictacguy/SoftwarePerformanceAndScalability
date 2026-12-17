@@ -2,11 +2,11 @@
 
 A scalable web application for searching movies from the IMDb dataset with comprehensive performance analysis.
 
-## ⚠️ VERY IMPORTANT
+## Data
 
-The following files are git-ignored in order to be able to perform commits with ease. Please refer to the slides to retrieve these datasets:
+The IMDb data files are not in the repository because of their size. Download them from the official IMDb datasets page (https://developer.imdb.com/non-commercial-datasets/) and put them in `data/`:
 
-**Data files (must be downloaded manually):**
+**Data files (download manually):**
 ```
 data/
 ├── name.basics.tsv
