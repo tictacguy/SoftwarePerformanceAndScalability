@@ -1,0 +1,11 @@
+# Dependency updates. Security alerts and fixes are enabled in the repository settings.
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      pip:
+        patterns:
+          - "*"
